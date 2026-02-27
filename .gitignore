@@ -1,0 +1,7 @@
+*.tif
+*.tiff
+*.zip
+*.pyc
+__pycache__/
+.vscode/
+*.log
